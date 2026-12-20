@@ -1,0 +1,39 @@
+name: Bug
+description: Something in the mod is broken or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, what you expected, and how to make it happen again. Screenshots and videos help.
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader
+      options: [Fabric, NeoForge]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Shadowbound version
+      placeholder: 1.0.2
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Singleplayer, Server]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Drop latest.log or the crash report here. A log can show your username or a server's address; remove them if you want.
+  - type: input
+    id: mods
+    attributes:
+      label: Other mods or modpack
