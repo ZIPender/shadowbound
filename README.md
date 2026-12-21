@@ -11,7 +11,7 @@
   &nbsp;|&nbsp;
   <a href="#shadows">Shadows</a> ·
   <a href="#install">Install</a> ·
-  <a href="https://github.com/ZIPender/shadowbound-mod/issues/new/choose">Report a bug</a>
+  <a href="https://github.com/ZIPender/shadowbound/issues/new/choose">Report a bug</a>
 </p>
 
 A Minecraft mod: kill a creature and it can become your Shadow. Summon it, command it, ride it.
@@ -48,7 +48,7 @@ Needs Minecraft 1.21.1. Install on client and server.
 - **Fabric:** also needs Fabric API.
 - **NeoForge:** nothing else.
 
-**Found a bug, or have an idea?** [Open an issue](https://github.com/ZIPender/shadowbound-mod/issues/new/choose).
+**Found a bug, or have an idea?** [Open an issue](https://github.com/ZIPender/shadowbound/issues/new/choose).
 
 ![Credits](media/titles/credits.png)
 
