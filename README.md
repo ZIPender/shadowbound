@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/gallery/05-shadow-army.jpg" width="100%" alt="A player in the Dark City with their Shadows: violet, outlined copies of a Carapace Demon, a Black Knight, spiders and more.">
+  <img src="media/banner.jpg" width="100%" alt="Shadowbound: a player in the Dark City with their Shadows, violet, outlined copies of a Carapace Demon, a Black Knight, spiders and more.">
 </p>
 
 <h1 align="center">Shadowbound</h1>
